@@ -39,7 +39,7 @@
   "dependencies": {
     "@vscode/codicons": "^0.0.32",
     "axios": "^1.1.2",
-    "glob": "^8.0.3",
+    "glob": "^14.0.6",
     "html-escaper": "^3.0.3",
     "luabundle": "^1.6.0",
     "nodejs-file-downloader": "^4.10.2",
